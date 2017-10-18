@@ -2,7 +2,37 @@
 # Change Log for krail-option
 
 
-# [0.11.1.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-18)
+# [0.11.2.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-18)
+
+## Summary
+
+- Corrected version
+- Amended import for OptionChangeMessage
+- OptionChangeMessage moved to API
+
+
+## Issues closed
+   None
+
+## Detail
+
+Corrected version
+
+
+---
+
+Amended import for OptionChangeMessage
+
+
+---
+
+OptionChangeMessage moved to API
+
+
+---
+---
+
+# [0.11.1.0](https://github.com/davidsowerby/krail-option/tree/0.11.1.0) (2017-10-18)
 
 ## Summary
 
