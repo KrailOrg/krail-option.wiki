@@ -2,7 +2,41 @@
 # Change Log for krail-option
 
 
-# [0.11.2.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-18)
+# [0.12.0.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+
+## Summary
+
+- Fix [6](https://github.com/davidsowerby/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
+- OptionCache is Singleton by default.  cache() and getValueFromCache() added
+
+
+## Issues closed
+
+### Fixes
+- [6](https://github.com/davidsowerby/krail-option/issues/6) KayTee build: Unit Test failed
+ 
+
+### Quality
+- [2](https://github.com/davidsowerby/krail-option/issues/2) Improve MockCache
+ 
+
+
+## Detail
+
+Fix [6](https://github.com/davidsowerby/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
+
+
+---
+
+OptionCache is Singleton by default.  cache() and getValueFromCache() added
+
+Test coverage improved.  Fix [2](https://github.com/davidsowerby/krail-option/issues/2) MockCache removed as it serves no useful purpose
+
+
+---
+---
+
+# [0.11.2.0](https://github.com/davidsowerby/krail-option/tree/0.11.2.0) (2017-10-18)
 
 ## Summary
 
