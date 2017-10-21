@@ -2,7 +2,31 @@
 # Change Log for krail-option
 
 
-# [0.12.0.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+# [0.12.1.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+
+## Summary
+
+- Version updated
+- TestOptionModule reinstated
+
+
+## Issues closed
+   None
+
+## Detail
+
+Version updated
+
+
+---
+
+TestOptionModule reinstated
+
+
+---
+---
+
+# [0.12.0.0](https://github.com/davidsowerby/krail-option/tree/0.12.0.0) (2017-10-21)
 
 ## Summary
 
