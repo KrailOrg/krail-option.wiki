@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.12.1.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+# [0.12.2.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+
+## Summary
+
+- Removed direct dependency on option-api, krail-i18n updated (brings option-api with it)
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed direct dependency on option-api, krail-i18n updated (brings option-api with it)
+
+
+---
+---
+
+# [0.12.1.0](https://github.com/davidsowerby/krail-option/tree/0.12.1.0) (2017-10-21)
 
 ## Summary
 
