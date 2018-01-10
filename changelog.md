@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.12.2.0](https://github.com/davidsowerby/krail-option/tree/) (2017-10-21)
+# [0.12.3.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-09)
+
+## Summary
+
+- Updated to use krail-i18n:0.10.4.0 which brings in revised eventbus-api.  Test modified to wait for async message
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated to use krail-i18n:0.10.4.0 which brings in revised eventbus-api.  Test modified to wait for async message
+
+
+---
+---
+
+# [0.12.2.0](https://github.com/davidsowerby/krail-option/tree/0.12.2.0) (2017-10-21)
 
 ## Summary
 
