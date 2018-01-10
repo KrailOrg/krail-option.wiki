@@ -2,7 +2,31 @@
 # Change Log for krail-option
 
 
-# [0.12.4.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-10)
+# [0.13.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-10)
+
+## Summary
+
+- Change to MessageBus from MessageBusProvider
+- krail-i18n:0.10.5.0 and Gradle wrapper to 4.4.1
+
+
+## Issues closed
+   None
+
+## Detail
+
+Change to MessageBus from MessageBusProvider
+
+
+---
+
+krail-i18n:0.10.5.0 and Gradle wrapper to 4.4.1
+
+
+---
+---
+
+# [0.12.4.0](https://github.com/davidsowerby/krail-option/tree/0.12.4.0) (2018-01-10)
 
 ## Summary
 
