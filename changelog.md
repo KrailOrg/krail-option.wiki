@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.12.3.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-09)
+# [0.12.4.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-10)
+
+## Summary
+
+- Moved to mbassador dependency to testCompile
+
+
+## Issues closed
+   None
+
+## Detail
+
+Moved to mbassador dependency to testCompile
+
+
+---
+---
+
+# [0.12.3.0](https://github.com/davidsowerby/krail-option/tree/0.12.3.0) (2018-01-10)
 
 ## Summary
 
