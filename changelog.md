@@ -2,10 +2,11 @@
 # Change Log for krail-option
 
 
-# [0.13.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-10)
+# [0.15.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-11)
 
 ## Summary
 
+- Update to krail-i18n:0.10.6.0 remvoving OptionContainerProvider from the Option API.  Also removed deprecated MessageFormat calls
 - Change to MessageBus from MessageBusProvider
 - krail-i18n:0.10.5.0 and Gradle wrapper to 4.4.1
 
@@ -14,6 +15,11 @@
    None
 
 ## Detail
+
+Update to krail-i18n:0.10.6.0 remvoving OptionContainerProvider from the Option API.  Also removed deprecated MessageFormat calls
+
+
+---
 
 Change to MessageBus from MessageBusProvider
 
