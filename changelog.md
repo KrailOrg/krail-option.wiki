@@ -2,10 +2,13 @@
 # Change Log for krail-option
 
 
-# [0.15.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-01-11)
+# [0.16.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-04-03)
 
 ## Summary
 
+- Various classes made Serializable
+- DefaultOption is Serializable
+- OptionKeyLocator made Serializable
 - Update to krail-i18n:0.10.6.0 remvoving OptionContainerProvider from the Option API.  Also removed deprecated MessageFormat calls
 - Change to MessageBus from MessageBusProvider
 - krail-i18n:0.10.5.0 and Gradle wrapper to 4.4.1
@@ -15,6 +18,21 @@
    None
 
 ## Detail
+
+Various classes made Serializable
+
+
+---
+
+DefaultOption is Serializable
+
+
+---
+
+OptionKeyLocator made Serializable
+
+
+---
 
 Update to krail-i18n:0.10.6.0 remvoving OptionContainerProvider from the Option API.  Also removed deprecated MessageFormat calls
 
