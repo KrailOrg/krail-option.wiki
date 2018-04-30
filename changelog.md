@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.16.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-04-03)
+# [0.16.1.0](https://github.com/davidsowerby/krail-option/tree/) (2018-04-30)
+
+## Summary
+
+- OptionCache is transient
+
+
+## Issues closed
+   None
+
+## Detail
+
+OptionCache is transient
+
+
+---
+---
+
+# [0.16.0.0](https://github.com/davidsowerby/krail-option/tree/0.16.0.0) (2018-04-03)
 
 ## Summary
 
@@ -132,31 +150,31 @@ TestOptionModule reinstated
 
 ## Summary
 
-- Fix [6](https://github.com/davidsowerby/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
+- Fix [6](https://github.com/KrailOrg/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
 - OptionCache is Singleton by default.  cache() and getValueFromCache() added
 
 
 ## Issues closed
 
 ### Fixes
-- [6](https://github.com/davidsowerby/krail-option/issues/6) KayTee build: Unit Test failed
+- [6](https://github.com/KrailOrg/krail-option/issues/6) KayTee build: Unit Test failed
  
 
 ### Quality
-- [2](https://github.com/davidsowerby/krail-option/issues/2) Improve MockCache
+- [2](https://github.com/KrailOrg/krail-option/issues/2) Improve MockCache
  
 
 
 ## Detail
 
-Fix [6](https://github.com/davidsowerby/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
+Fix [6](https://github.com/KrailOrg/krail-option/issues/6) Tests corrected, missing method implemented in MockOption
 
 
 ---
 
 OptionCache is Singleton by default.  cache() and getValueFromCache() added
 
-Test coverage improved.  Fix [2](https://github.com/davidsowerby/krail-option/issues/2) MockCache removed as it serves no useful purpose
+Test coverage improved.  Fix [2](https://github.com/KrailOrg/krail-option/issues/2) MockCache removed as it serves no useful purpose
 
 
 ---
@@ -196,8 +214,8 @@ OptionChangeMessage moved to API
 
 ## Summary
 
-- Fix [3](https://github.com/davidsowerby/krail-option/issues/3) MockOption constructor made public
-- Fix [5](https://github.com/davidsowerby/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
+- Fix [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor made public
+- Fix [5](https://github.com/KrailOrg/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
 - Option sends a OptionChangeMessage via the GlobalBus when an option value is changed, or option level is deleted
 - Removed Kotlin (not currently used), updated kaytee plugin and testutils
 
@@ -205,18 +223,18 @@ OptionChangeMessage moved to API
 ## Issues closed
 
 ### Tasks
-- [3](https://github.com/davidsowerby/krail-option/issues/3) MockOption constructor should be public
+- [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor should be public
  
 
 
 ## Detail
 
-Fix [3](https://github.com/davidsowerby/krail-option/issues/3) MockOption constructor made public
+Fix [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor made public
 
 
 ---
 
-Fix [5](https://github.com/davidsowerby/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
+Fix [5](https://github.com/KrailOrg/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
 
 
 ---
@@ -252,29 +270,6 @@ Added MockCache, plus tests migrated from core
 
 Enabled changelog
 
-
----
----
-
-# [0.9.0.0.ad87d20](https://github.com/davidsowerby/krail-option/tree/0.9.0.0.ad87d20) (2017-08-21)
-
-## Summary
-
-- Initial extract from Krail core
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Initial extract from Krail core
-
-
----
-
-Initial commit
 
 ---
 ---
