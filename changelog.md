@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.16.1.0](https://github.com/davidsowerby/krail-option/tree/) (2018-04-30)
+# [0.16.2.0](https://github.com/davidsowerby/krail-option/tree/) (2018-05-12)
+
+## Summary
+
+- Serializable removed from Option interface, used at implementation level instead (otherwise MockOption needs to be Serializable and that is not easy).  Dependecies updated
+
+
+## Issues closed
+   None
+
+## Detail
+
+Serializable removed from Option interface, used at implementation level instead (otherwise MockOption needs to be Serializable and that is not easy).  Dependecies updated
+
+
+---
+---
+
+# [0.16.1.0](https://github.com/davidsowerby/krail-option/tree/0.16.1.0) (2018-04-30)
 
 ## Summary
 
@@ -245,30 +263,6 @@ Option sends a OptionChangeMessage via the GlobalBus when an option value is cha
 ---
 
 Removed Kotlin (not currently used), updated kaytee plugin and testutils
-
-
----
----
-
-# [0.10.0.0.9e825e2](https://github.com/davidsowerby/krail-option/tree/0.10.0.0.9e825e2) (2017-08-21)
-
-## Summary
-
-- Added MockCache, plus tests migrated from core
-- Enabled changelog
-
-
-## Issues closed
-   None
-
-## Detail
-
-Added MockCache, plus tests migrated from core
-
-
----
-
-Enabled changelog
 
 
 ---
