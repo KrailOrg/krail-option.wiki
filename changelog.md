@@ -2,7 +2,25 @@
 # Change Log for krail-option
 
 
-# [0.16.2.0](https://github.com/davidsowerby/krail-option/tree/) (2018-05-12)
+# [0.17.0.0](https://github.com/davidsowerby/krail-option/tree/) (2018-05-13)
+
+## Summary
+
+- Merged DefaultOption into OptionBase, no benefit for being separate
+
+
+## Issues closed
+   None
+
+## Detail
+
+Merged DefaultOption into OptionBase, no benefit for being separate
+
+
+---
+---
+
+# [0.16.2.0](https://github.com/davidsowerby/krail-option/tree/0.16.2.0) (2018-05-12)
 
 ## Summary
 
@@ -223,46 +241,6 @@ Amended import for OptionChangeMessage
 ---
 
 OptionChangeMessage moved to API
-
-
----
----
-
-# [0.11.1.0](https://github.com/davidsowerby/krail-option/tree/0.11.1.0) (2017-10-18)
-
-## Summary
-
-- Fix [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor made public
-- Fix [5](https://github.com/KrailOrg/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
-- Option sends a OptionChangeMessage via the GlobalBus when an option value is changed, or option level is deleted
-- Removed Kotlin (not currently used), updated kaytee plugin and testutils
-
-
-## Issues closed
-
-### Tasks
-- [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor should be public
- 
-
-
-## Detail
-
-Fix [3](https://github.com/KrailOrg/krail-option/issues/3) MockOption constructor made public
-
-
----
-
-Fix [5](https://github.com/KrailOrg/krail-option/issues/5) No call back event is now produced.  An OptionChangeMessage is sent via the GlobalBus instead
-
-
----
-
-Option sends a OptionChangeMessage via the GlobalBus when an option value is changed, or option level is deleted
-
-
----
-
-Removed Kotlin (not currently used), updated kaytee plugin and testutils
 
 
 ---
